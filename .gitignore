@@ -1,0 +1,6 @@
+(.venv) kantaro@M2-Air camp_news % git add .
+git commit -m "Implement AI conversation generation and Instagram fetch improvements"
+
+On branch master
+nothing to commit, working tree clean.env
+.instagram/
